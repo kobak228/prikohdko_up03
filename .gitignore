@@ -1,0 +1,12 @@
+grafana.ini
+.env
+*.env
+*.sqlite3
+*.sqlite
+*.db
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
